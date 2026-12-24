@@ -1,4 +1,4 @@
-# Học chữ Hán HSK
+# Luyện HSK
 
 Web học tiếng Trung cho người Việt theo đề cương HSK 3.0: học chữ, từ vựng, ngữ pháp, luyện nói, đối đáp, trò chơi và thi thử. Miễn phí, không cần đăng nhập, tiến độ lưu trên máy người học.
 
